@@ -1,0 +1,9 @@
+.env
+*.pkl
+fila_eventos_backup.json
+__pycache__/
+*.pyc
+.venv/
+teste_predicao.py
+teste_webhook.py
+teste_webhook2.py

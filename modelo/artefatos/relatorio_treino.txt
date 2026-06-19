@@ -1,0 +1,22 @@
+Relatorio de Treinamento — Sentinela IA
+Gerado em: 2026-06-18 18:07:21
+==================================================
+
+Hiperparametros selecionados:
+  class_weight: balanced
+  max_depth: 20
+  min_samples_split: 2
+  n_estimators: 100
+
+Metricas no dataset de treino completo:
+  Acuracia geral: 1.0000
+  Recall nivel 0 (Seguro):   1.0000
+  Recall nivel 1 (Suspeito): 1.0000
+  Recall nivel 2 (Critico):  1.0000
+
+Recall classe critica (validacao cruzada 5-fold): 0.7893
+
+Matriz de confusao (linhas=real, colunas=predito):
+  [[66  0  0]
+ [ 0 36  0]
+ [ 0  0 38]]

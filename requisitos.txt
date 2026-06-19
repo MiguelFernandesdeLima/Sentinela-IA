@@ -1,0 +1,29 @@
+# ============================================
+# SENTINELA IA - DEPENDENCIAS PYTHON
+# ============================================
+# Instale com: pip install -r requisitos.txt
+# Compativel com Python 3.10+
+# Versoes fixas para garantir reproducibilidade entre ambientes.
+# ============================================
+
+# --- Machine Learning e Processamento de Dados ---
+scikit-learn==1.3.0
+pandas==2.1.0
+numpy==1.25.0
+joblib==1.3.2
+
+# --- Configuracao e Ambiente ---
+python-dotenv==1.0.0
+
+# --- Comunicacao e Alertas ---
+requests==2.31.0
+
+# --- Agendamento de Tarefas (retreino automatico semanal) ---
+schedule==1.2.0
+
+# --- Seguranca e Criptografia (anonimizacao de credenciais nos logs) ---
+cryptography==41.0.0
+
+# --- Testes ---
+pytest==7.4.0
+pytest-mock==3.11.0
